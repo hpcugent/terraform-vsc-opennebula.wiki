@@ -1,0 +1,2 @@
+- [VSC Cloud Documentation](https://docs.vscentrum.be/cloud/pilot/opentofu.html)
+- [hpcugent/opennebula on the OpenTofu Registry](https://search.opentofu.org/module/hpcugent/opennebula/vsc/latest)
